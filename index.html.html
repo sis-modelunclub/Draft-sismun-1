@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISMUN-I | The Modern Pantheon</title>
+    <!-- Google Fonts: Cinzel for the Greek feel, Inter for modern body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Inter:wght@300;400;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2b2828;
+            --secondary: #bd0000;
+            --text-light: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--primary);
+            color: var(--text-light);
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 8px solid var(--secondary);
+            background: linear-gradient(rgba(43, 40, 40, 0.8), rgba(43, 40, 40, 0.8)),
+                        url('https://images.unsplash.com/photo-1551009175-15bdf9dcb580?q=80&w=2070&auto=format&fit=crop'); /* Replace with a Greek Statue image */
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 5rem;
+            letter-spacing: 10px;
+            color: var(--text-light);
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--secondary);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            background: rgba(43, 40, 40, 0.95);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(189, 0, 0, 0.3);
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--secondary);
+        }
+
+        /* Committees Section */
+        .section-title {
+            font-family: 'Cinzel', serif;
+            font-size: 3rem;
+            text-align: center;
+            padding: 60px 0;
+            color: var(--secondary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 0 10%;
+            margin-bottom: 100px;
+        }
+
+        .card {
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 40px;
+            background: #333030;
+            transition: 0.4s;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            border-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            font-family: 'Cinzel', serif;
+            margin-bottom: 15px;
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 5px; height: 100%;
+            background: var(--secondary);
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .card:hover::before {
+            opacity: 1;
+        }
+
+        /* Button Style */
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: 900;
+            margin-top: 20px;
+            transition: 0.3s;
+            border: none;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background: white;
+            color: var(--secondary);
+        }
+
+        footer {
+            padding: 50px;
+            text-align: center;
+            font-size: 0.7rem;
+            opacity: 0.6;
+            border-top: 1px solid rgba(189, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SISMUN-I</div>
+        <div>
+            <a href="#about">About</a>
+            <a href="#committees">Committees</a>
+            <a href="#resources">Resources</a>
+            <a href="#apply" style="color: var(--secondary);">Apply</a>
+        </div>
+    </nav>
+
+    <header>
+        <p class="subtitle">The Modern Pantheon</p>
+        <h1>SISMUN I</h1>
+        <p>Diplomacy woven in the threads of fate.</p>
+        <a href="#committees" class="btn">Explore Committees</a>
+    </header>
+
+    <main id="committees">
+        <h2 class="section-title">The Councils</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>DISEC</h3>
+                <p>The Forge of Hephaestus. Discussing global security and the disarmament of ancient fires.</p>
+            </div>
+            <div class="card">
+                <h3>UNHRC</h3>
+                <p>The Scales of Themis. Protecting the inherent rights of every mortal across the globe.</p>
+            </div>
+            <div class="card">
+                <h3>ECOSOC</h3>
+                <p>The Wealth of Plutus. Navigating the modern labyrinth of global trade and economy.</p>
+            </div>
+            <div class="card">
+                <h3>CRISIS</h3>
+                <p>The Chaos of Eris. Rapid response and strategy in the face of unfolding mythology.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 SISMUN-I. DESIGNED FOR THE ARCHITECTS OF THE FUTURE.
+    </footer>
+
+</body>
+</html>
